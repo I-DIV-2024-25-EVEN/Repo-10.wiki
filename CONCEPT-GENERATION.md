@@ -20,4 +20,8 @@ Sl. No | Functions
 **concept 4**
 ![WhatsApp Image 2025-06-13 at 16 30 21_4abbc7cf](https://github.com/user-attachments/assets/0152659f-63e2-41ce-acf6-3e1dfb8af936)
 
-**FUNCTION TREE:**
+******FUNCTION TREE**:****
+![Screenshot 2025-06-17 172819](https://github.com/user-attachments/assets/550deaec-5018-4e25-954e-97e8a023b97a)
+****SUBFUNCTIONS**:**
+![Screenshot 2025-06-17 170834](https://github.com/user-attachments/assets/f9119d87-e49c-4326-b4f6-81374e8e0def)
+
