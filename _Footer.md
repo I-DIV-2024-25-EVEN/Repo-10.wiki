@@ -1,6 +1,6 @@
 TEAM 10
 
-SI.NO                 NAME                              ROLLNO                                  USN                            EMAIL          
+**SI.NO**              ** NAME **                       **ROLLNO**                           ** USN **                                  **EMAIL**         
 
 
 
