@@ -10,4 +10,14 @@
 
 **SELECTED DESIGN**:
 
+![WhatsApp Image 2025-06-18 at 09 59 33_c6a5bcdd](https://github.com/user-attachments/assets/5637c53c-652e-46d2-aa0e-3ce6b9f7884a)
 
+**product architecture:**
+
+**SL. No. | Subsystem**
+
+**1       | drive mechanism**
+**2       | rotating platform**
+**3       | led indication unit**
+**4       |electrical wiring**
+**5       |control interface**
