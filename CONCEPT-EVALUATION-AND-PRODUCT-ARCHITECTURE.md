@@ -21,3 +21,5 @@
 **3       | led indication unit**
 **4       |electrical wiring**
 **5       |control interface**
+![Screenshot 2025-06-18 101436](https://github.com/user-attachments/assets/6e1c3490-fb1a-48c2-9756-2ac2f4689a0b)
+
