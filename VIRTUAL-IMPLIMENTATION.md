@@ -10,7 +10,7 @@
 
 ****FLOWCHART:****
 ![Screenshot 2025-06-18 120432](https://github.com/user-attachments/assets/534be02b-8fa8-4880-ac8a-4b6008fbbfc4)
-![Screenshot 2025-06-18 120451](https://github.com/user-attachments/assets/14c4390f-0e5d-488f-a326-a0301952da3e)
+   ![Screenshot 2025-06-18 120451](https://github.com/user-attachments/assets/14c4390f-0e5d-488f-a326-a0301952da3e)
 
 
 BOM:
