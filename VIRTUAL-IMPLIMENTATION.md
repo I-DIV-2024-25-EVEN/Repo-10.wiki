@@ -11,3 +11,9 @@
 ****FLOWCHART:****
 ![Screenshot 2025-06-18 120432](https://github.com/user-attachments/assets/534be02b-8fa8-4880-ac8a-4b6008fbbfc4)
 ![Screenshot 2025-06-18 120451](https://github.com/user-attachments/assets/bd357df4-e4c7-4d4a-950b-653b1b114939)
+
+BOM:
+![Screenshot 2025-06-18 121108](https://github.com/user-attachments/assets/8b8bfc4f-1275-402c-8bea-4b708df1733a)
+![Screenshot 2025-06-18 121108](https://github.com/user-attachments/assets/8b8bfc4f-1275-402c-8bea-4b708df1733a)
+
+
