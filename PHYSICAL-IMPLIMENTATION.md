@@ -36,5 +36,6 @@
 ![WhatsApp Image 2025-06-13 at 16 04 50_f9850c0c](https://github.com/user-attachments/assets/dce92503-7f25-4910-a803-70818ad9ce60)
 
 **BOM:**
+![WhatsApp Image 2025-06-19 at 15 34 03_e64b7399](https://github.com/user-attachments/assets/ee4b915c-5751-4405-9a0d-4515c2f7653a)
 
 
